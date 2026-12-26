@@ -33,7 +33,7 @@
 
 ## ⚙️ Configuration
 
-VoteSystem Extension configuration is managed via TypeWriter's manifest system. Requires Typewriter `0.9.0-beta-177` on Paper.
+VoteSystem Extension configuration is managed via TypeWriter's manifest system. Requires Typewriter `0.9.0-beta-178` on Paper.
 
 | Entry | Id | Role |
 |---|---|---|
